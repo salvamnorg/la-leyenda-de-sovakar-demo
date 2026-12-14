@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/76bd7b1e-8559-4d78-8acf-1e3749da5ac4" width="100%" alt="La leyenda de Sovakar">
+  <img src="https://github.com/user-attachments/assets/30eaa59b-404f-477f-a179-ef4e649b8e96" width="100%" alt="La leyenda de Sovakar">
 </p>
+
 
 ⚔️ La leyenda de Sovakar
 
