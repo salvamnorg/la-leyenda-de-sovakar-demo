@@ -1,7 +1,6 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/30eaa59b-404f-477f-a179-ef4e649b8e96" width="100%" alt="La leyenda de Sovakar">
-</p>
-
+<a href="https://www.youtube.com/watch?v=eWuGo4X4Mf4">
+  <img src="https://img.youtube.com/vi/eWuGo4X4Mf4/0.jpg" alt="Ver video" width="560">
+</a>
 
 ⚔️ La leyenda de Sovakar
 
